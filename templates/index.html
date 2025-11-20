@@ -648,7 +648,10 @@
                         maxLen: maxLen,
                         charset: charsetValues,
                         algoritmo: algoritmo,
-                        multinucleo: multinucleo
+                        multinucleo: multinucleo,
+                        num_cores: multinucleo ? navigator.hardwareConcurrency : 1
+
+                        
                     })
                 });
                 
